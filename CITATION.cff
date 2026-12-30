@@ -33,9 +33,6 @@ identifiers:
   - type: url
     value: "https://hexagonmath.org/2612.06760"
     description: "Hexagon Math record (2612.06760)"
-  - type: url
-    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000157&version=1"
-    description: "Palomar Registry record (PALOMAR-2026-12-24-000157)"
 keywords:
   - domination
   - cartesian-products
