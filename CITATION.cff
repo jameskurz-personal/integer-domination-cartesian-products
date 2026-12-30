@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the paper and the version of the accompanying software you used."
+title: "Integer Domination in Cartesian Products of Graphs"
+version: "3.0.0"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25571314"
+url: "https://hexagonmath.org/2612.06760"
+repository-code: "https://github.com/jameskurz-personal/integer-domination-cartesian-products"
+license: MIT
+authors:
+  - family-names: Kurz
+    given-names: James
+    affiliation: Independent Researcher
+    email: james.kurz@gmail.com
+    orcid: "https://orcid.org/0009-0005-1784-7675"
+abstract: >-
+  Proves that the integer k-domination number of G box H is at least
+  gamma(G) gamma(H) for all finite simple graphs G, H and every k >= 3
+  (formalized in Lean 4.37.0), together with 7 tau <= 2(|U| + nu_3) and an
+  unconditional 223/250 lower-bound factor for k = 2 via written reduction and
+  exact rational certificates.
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25571314"
+    description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25571315"
+    description: "Zenodo v1.0.0 record"
+  - type: doi
+    value: "10.5281/zenodo.25581436"
+    description: "Zenodo v2.0.0 record"
+  - type: url
+    value: "https://hexagonmath.org/2612.06760"
+    description: "Hexagon Math record (2612.06760)"
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000157&version=1"
+    description: "Palomar Registry record (PALOMAR-2026-12-24-000157)"
+keywords:
+  - domination
+  - cartesian-products
+  - graph-theory
+  - vizings-conjecture
+  - lean4
+preferred-citation:
+  type: article
+  title: "Integer Domination in Cartesian Products of Graphs"
+  version: "3.0.0"
+  authors:
+    - family-names: Kurz
+      given-names: James
+      affiliation: Independent Researcher
+      email: james.kurz@gmail.com
+      orcid: "https://orcid.org/0009-0005-1784-7675"
+  year: 2026

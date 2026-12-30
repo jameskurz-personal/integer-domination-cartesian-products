@@ -1,0 +1,35 @@
+name: Verify Integer Domination on Cartesian Products
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  cert-exact-replay:
+    name: k = 2 Exact Certificate (C++20 -ftrapv / UBSan + Python)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: python3 -m pip install --upgrade numpy
+      - name: Run C++ exact replay (-ftrapv + UBSan + controls + 0.89202) and Python exact verifier
+        run: ./verify_all.sh --threads 4
+
+  lean-five-gates:
+    name: Lean 4.37.0 5-Gate Verification (k >= 3 & k = 2)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch Mathlib cache
+        working-directory: lean
+        run: lake exe cache get
+      - name: Run all 5 Lean gates
+        run: ./verify_all.sh --lean-only --threads 4
